@@ -18,27 +18,43 @@ function solo(v) {
 function stop(v) { v.pause(); if (current === v) current = null; }
 
 /* ---------- hero reel ---------- */
-const phone = $('#phone'), tag = $('#phoneTag'), dots = $$('#dots i');
+const phone = $('#phone'), tag = $('#phoneTag'), tabs = $$('#reelStrip .reel-tab'), prog = $('#heroProg'), hp = $('#handphone');
 const reelVids = $$('video', phone);
-let ri = 0, heroOn = true, cardActive = false, started = false;
-const reelOK = () => started && heroOn && !cardActive && !document.hidden && !$('dialog[open]');
+let ri = 0, heroOn = true, cardActive = false, started = false, heroHover = false, reelTimer = null;
+const REEL_MS = 5500;
+const reelOK = () => started && heroOn && !cardActive && !heroHover && !document.hidden && !$('dialog[open]');
 function showReel(i) {
   ri = i;
   reelVids.forEach((v, j) => { v.classList.toggle('on', j === i); if (j !== i) v.pause(); });
   if (started) load(reelVids[(i + 1) % reelVids.length]);
-  dots.forEach((d, j) => { d.classList.remove('on'); if (j === i && started) { void d.offsetWidth; d.classList.add('on'); } });
+  tabs.forEach((t, j) => {
+    const on = j === i;
+    t.classList.toggle('on', on);
+    t.setAttribute('aria-pressed', String(on));
+  });
+  if (prog) {
+    prog.classList.remove('run');
+    if (started) { void prog.offsetWidth; prog.classList.add('run'); }
+  }
   tag.textContent = reelVids[i].dataset.label;
   phone.href = `media/full/${reelVids[i].dataset.k}.mp4`;
   phone.dataset.play = reelVids[i].dataset.k;
-  const hp = $('#handphone');
-  if (started) { hp.classList.remove('pop'); void hp.offsetWidth; hp.classList.add('pop'); }
   reelVids[i].currentTime = 0;
   if (reelOK()) solo(reelVids[i]);
 }
+function resetReelTimer() {
+  if (reelTimer) clearInterval(reelTimer);
+  if (!reduce) reelTimer = setInterval(() => { if (reelOK()) showReel((ri + 1) % reelVids.length); }, REEL_MS);
+}
 showReel(0);
+tabs.forEach((t, i) => t.addEventListener('click', () => { started = true; showReel(i); resetReelTimer(); }));
+if (hp) {
+  hp.addEventListener('pointerenter', () => { heroHover = true; hp.classList.add('paused'); });
+  hp.addEventListener('pointerleave', () => { heroHover = false; hp.classList.remove('paused'); if (reelOK()) solo(reelVids[ri]); });
+}
 /* the reel starts once the page has loaded, so its video never competes with the first paint */
 /* nothing in the phone moves before this, so the first paint is still */
-const start = () => setTimeout(() => { started = true; showReel(ri); }, 400);
+const start = () => setTimeout(() => { started = true; showReel(ri); resetReelTimer(); }, 400);
 if (fine) { if (document.readyState === 'complete') start(); else addEventListener('load', start, {once: true}); }
 else {
   /* phones: the poster shows first and the reel starts on the first touch or scroll (saves data, keeps the first paint still) */
@@ -47,7 +63,6 @@ else {
   ['touchstart', 'scroll', 'pointerdown'].forEach(t => addEventListener(t, go, {passive: true, once: true}));
 }
 seen(phone, on => { heroOn = on; if (on && reelOK()) solo(reelVids[ri]); else stop(reelVids[ri]); });
-if (!reduce) setInterval(() => { if (reelOK()) showReel((ri + 1) % reelVids.length); }, 3200);
 document.addEventListener('visibilitychange', () => { if (document.hidden && current) current.pause(); });
 
 /* ---------- goblin: parallax layers, blink, mouth opens on hover, bites on click ---------- */

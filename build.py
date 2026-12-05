@@ -315,11 +315,16 @@ def r_hero(d):
     eyebrow = ' <i>·</i> '.join(e(x) for x in h['eyebrow'])
     cuts = set(h['reel_cuts'])
     vids = []
+    tabs = []
     for i, r in enumerate(h['reel']):
         src = f'media/reel_{r["k"]}.mp4' if r['k'] in cuts else f'media/{r["k"]}.mp4'
         poster = 'poster' if i == 0 else 'data-poster'
         vids.append(f'<video{" class=\"on\"" if i == 0 else ""} muted loop playsinline preload="none" {poster}="assets/poster-{e(r["k"])}.webp" '
                     f'data-src="{src}" data-k="{e(r["k"])}" data-label="{e(r["label"])}" aria-hidden="true"></video>')
+        short_title = r['label'].split(' · ')[0]
+        tabs.append(f'<button type="button" class="reel-tab{" on" if i == 0 else ""}" data-i="{i}" aria-pressed="{"true" if i == 0 else "false"}">'
+                    f'<img src="assets/poster-{e(r["k"])}.webp" alt="" loading="lazy" width="160" height="90">'
+                    f'<span class="rt-meta"><i>0{i + 1}</i><b>{e(short_title)}</b></span></button>')
     first = h['reel'][0]
     return f'''<section class="hero" aria-label="Intro">
   <div class="wrap hero-grid">
@@ -327,7 +332,7 @@ def r_hero(d):
       <p class="eyebrow">{eyebrow}</p>
       <h1>{title}</h1>
       <p class="sub">{e(h["sub"])}</p>
-      <div class="hero-cta"><a class="pill big" href="#contact" data-open="talk">{e(d["cta_label"])} →</a><a class="link-btn" href="#work">See the work</a></div>
+      <div class="hero-cta"><a class="pill big" href="media/full/{e(first["k"])}.mp4" data-play="{e(first["k"])}">▶ Watch MissingNo.</a><a class="link-btn" href="#work">See all work ↓</a></div>
       <div class="mascot-row">
         <a class="mascot" id="mascot" href="#contact" data-open="talk" aria-label="{e(d["cta_label"])}">
           <span class="glow"></span>
@@ -352,16 +357,17 @@ def r_hero(d):
     </div>
     <div class="phone-col">
       <div class="handphone" id="handphone">
-        <div class="hp-float">
-          <a class="phone" id="phone" href="media/full/{e(first["k"])}.mp4" data-play="{e(first["k"])}" aria-label="Play the reel clip with sound">
-            {"".join(vids)}
-            <span class="tagline" id="phoneTag">{e(first["label"])}</span>
-            <span class="snd">{SOUND_ICON}Tap for sound</span>
-            <span class="dots" id="dots" aria-hidden="true">{"<i></i>" * len(h["reel"])}</span>
-          </a>
+        <div class="deck-bar">
+          <div class="deck-left"><span class="rec-dot" aria-hidden="true"></span><span class="tagline" id="phoneTag">{e(first["label"])}</span></div>
+          <span class="deck-spec">16:9 · 1080P · -14 LUFS</span>
         </div>
-        <svg class="burst b1" viewBox="0 0 60 60" aria-hidden="true"><path d="M30 6 L32 24 M12 14 L22 28 M6 34 L20 36"/></svg>
-        <svg class="burst b2" viewBox="0 0 60 60" aria-hidden="true"><path d="M30 6 L28 24 M48 14 L38 28 M54 34 L40 36"/></svg>
+        <a class="phone" id="phone" href="media/full/{e(first["k"])}.mp4" data-play="{e(first["k"])}" aria-label="Play the reel clip with sound">
+          {"".join(vids)}
+          <span class="hero-play" aria-hidden="true"><span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></span>
+          <span class="snd">{SOUND_ICON}Tap for sound</span>
+          <span class="hero-prog" id="heroProg" aria-hidden="true"></span>
+        </a>
+        <div class="reel-strip" id="reelStrip" role="tablist" aria-label="Showreel clips">{"".join(tabs)}</div>
       </div>
     </div>
   </div>
