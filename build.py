@@ -359,7 +359,6 @@ def r_hero(d):
             <span class="snd">{SOUND_ICON}Tap for sound</span>
             <span class="dots" id="dots" aria-hidden="true">{"<i></i>" * len(h["reel"])}</span>
           </a>
-          <img class="hand" src="assets/hand.webp" srcset="assets/hand-360.webp 360w, assets/hand-480.webp 480w, assets/hand.webp 540w" sizes="(max-width:760px) 84vw, 600px" width="540" height="746" alt="" fetchpriority="high">
         </div>
         <svg class="burst b1" viewBox="0 0 60 60" aria-hidden="true"><path d="M30 6 L32 24 M12 14 L22 28 M6 34 L20 36"/></svg>
         <svg class="burst b2" viewBox="0 0 60 60" aria-hidden="true"><path d="M30 6 L28 24 M48 14 L38 28 M54 34 L40 36"/></svg>
@@ -410,8 +409,8 @@ def r_work(d):
       <div><p class="kicker">Recent work</p><h2>Fresh from the cave</h2></div>
       <div class="chips" role="group" aria-label="Filter work">
         <button class="chip" type="button" aria-pressed="true" data-f="all">All</button>
-        <button class="chip" type="button" aria-pressed="false" data-f="ugc">AI UGC</button>
-        <button class="chip" type="button" aria-pressed="false" data-f="anim">AI Animation</button>
+        <button class="chip" type="button" aria-pressed="false" data-f="anim">Long-Form &amp; 3D</button>
+        <button class="chip" type="button" aria-pressed="false" data-f="ugc">Edits &amp; Motion</button>
       </div>
     </div>
   </div>
@@ -473,10 +472,11 @@ def r_statics(d):
     def still(im, cls, w, h):
         return (f'<button class="still {cls}" type="button" data-full="{e(im["src"])}" aria-label="Enlarge: {e(im["alt"])}">'
                 f'<img src="{e(im["src"])}" width="{w}" height="{h}" alt="" loading="lazy" decoding="async"><span aria-hidden="true">{e(im["label"])}</span></button>')
+    ads_html = f'<div class="sgal">{"".join(still(i, "ad", 360, 540) for i in s["ads"])}</div>' if s["ads"] else ''
     return f'''<section class="bt" id="statics">
   <div class="wrap">
     <div class="sec-head"><div><p class="kicker">{e(s["kicker"])}</p><h2>{e(s["title"])}</h2></div><p class="sec-note">{e(s["note"])}</p></div>
-    <div class="sgal">{"".join(still(i, "ad", 360, 540) for i in s["ads"])}</div>
+    {ads_html}
     <div class="tgal">{"".join(still(i, "th", 480, 270) for i in s["thumbs"])}</div>
   </div>
 </section>'''
@@ -528,14 +528,14 @@ def r_process(d):
                     f'<span class="who {s["who"]}">{e(s["who_label"])}</span></li>' for i, s in enumerate(d['process']))
     return f'''<section class="bt" id="process">
   <div class="wrap">
-    <div class="sec-head"><div><p class="kicker">Process</p><h2>Where AI works, where I decide</h2></div><p class="sec-note">Scroll to scrub</p></div>
+    <div class="sec-head"><div><p class="kicker">Process</p><h2>How every cut comes together</h2></div><p class="sec-note">Scroll to scrub</p></div>
     <div class="tl" id="tl" aria-hidden="true">
-      <div class="tl-top"><span>ad_v3_final_FINAL.prproj</span><span class="tc" id="tc">00:00:00:00</span></div>
+      <div class="tl-top"><span>missingno_master_FINAL.prproj</span><span class="tc" id="tc">00:00:00:00</span></div>
       <div class="tracks">
         <div class="ruler"></div>
-        <div class="trk" data-n="V2"><span class="clip" style="left:28%;width:20%;background:var(--paper)">hooks ×3</span><span class="clip" style="left:76%;width:22%;background:var(--paper)">captions</span></div>
-        <div class="trk" data-n="V1"><span class="clip" style="left:0;width:24%;background:var(--soft)">refs + brief</span><span class="clip" style="left:50%;width:24%;background:var(--lilac)">AI scenes</span><span class="clip" style="left:76%;width:22%;background:var(--lime)">motion</span></div>
-        <div class="trk" data-n="A1"><span class="clip wave" style="left:50%;width:24%">AI voice</span><span class="clip wave" style="left:76%;width:22%">mix −20 dB SFX</span></div>
+        <div class="trk" data-n="V2"><span class="clip" style="left:28%;width:20%;background:var(--paper)">cold open + hook</span><span class="clip" style="left:76%;width:22%;background:var(--paper)">AE graphics</span></div>
+        <div class="trk" data-n="V1"><span class="clip" style="left:0;width:24%;background:var(--soft)">raw + brief</span><span class="clip" style="left:50%;width:24%;background:var(--lilac)">3D + motion</span><span class="clip" style="left:76%;width:22%;background:var(--lime)">color + polish</span></div>
+        <div class="trk" data-n="A1"><span class="clip wave" style="left:50%;width:24%">narration + music</span><span class="clip wave" style="left:76%;width:22%">mix -14 LUFS SFX</span></div>
         <div class="head-line" id="playhead"></div>
       </div>
     </div>

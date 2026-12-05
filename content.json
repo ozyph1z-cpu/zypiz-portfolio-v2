@@ -4,10 +4,10 @@
     "lang": "en",
     "locale": "en_US",
     "name": "Zypiz",
-    "title": "Zypiz · AI Animation & AI UGC Editor",
-    "description": "AI UGC ads and animated Shorts for brands and creators on Meta, TikTok and YouTube Shorts. Video editor for 9 years, developer for 3.",
+    "title": "Zypiz · Retention Video Editor & Motion Designer",
+    "description": "Marcelo (Zypiz) — Retention video editor & motion designer. 9 years crafting YouTube long-form, documentaries, 3D sequences and thumbnails.",
     "og_image": "og.jpg",
-    "og_image_alt": "Zypiz, AI animation and AI UGC editor: the goblin mascot next to the headline AI makes the footage, I make it bite.",
+    "og_image_alt": "Zypiz, retention video editor and motion designer.",
     "theme_color": "#0b0710",
     "favicon": "favicon.webp",
     "apple_touch_icon": "apple-touch-icon.png",
@@ -22,475 +22,155 @@
     "x_url": "https://x.com/zyp1z"
   },
   "nav": [
-    {
-      "label": "Work",
-      "href": "#work"
-    },
-    {
-      "label": "Cases",
-      "href": "#cases"
-    },
-    {
-      "label": "Systems",
-      "href": "#systems"
-    },
-    {
-      "label": "Process",
-      "href": "#process"
-    },
-    {
-      "label": "About",
-      "href": "#about"
-    },
-    {
-      "label": "FAQ",
-      "href": "#faq"
-    }
+    { "label": "Work", "href": "#work" },
+    { "label": "Cases", "href": "#cases" },
+    { "label": "Thumbnails", "href": "#statics" },
+    { "label": "Process", "href": "#process" },
+    { "label": "About", "href": "#about" }
   ],
-  "cta_label": "Send a brief",
+  "cta_label": "Book an edit",
   "hero": {
-    "eyebrow": [
-      "Video editor",
-      "AI engineer",
-      "Developer"
-    ],
-    "title": "AI makes the footage. I make it <em>bite.</em>",
-    "sub": "AI UGC ads and animated Shorts for brands and creators on Meta, TikTok and YouTube Shorts.",
+    "eyebrow": ["Video editor", "Motion designer", "9 years"],
+    "title": "Videos are boring. I make them <em>bite.</em>",
+    "sub": "Retention-focused YouTube long-form, documentaries, gaming lore essays, and custom 2D/3D motion graphics. Edited to hold attention past the 30-second mark.",
     "hint_mouse": "hover her. then click.",
     "hint_touch": "tap her. she bites.",
     "reel": [
-      {
-        "k": "p_trailer",
-        "label": "AI Animation · 6 styles"
-      },
-      {
-        "k": "g_glossa",
-        "label": "AI Song Ad · Glossa"
-      },
-      {
-        "k": "z_dracula",
-        "label": "AI Animation · 1.2K day 1"
-      },
-      {
-        "k": "t_yig",
-        "label": "Analog Horror · TEORIZA"
-      },
-      {
-        "k": "z_vampire",
-        "label": "AI Animation"
-      },
-      {
-        "k": "c_pull",
-        "label": "AI UGC · Crown Cards"
-      }
+      { "k": "suu_missingno", "label": "MissingNo. Documentary · PokeSuutamie" },
+      { "k": "x_gumball", "label": "Gumball 3D Motion Edit · @zyp1z" },
+      { "k": "suu_3d_map", "label": "3D Japan Lore Sequence · PokeSuutamie" },
+      { "k": "yt_darksouls", "label": "Gaming Channel Overhaul · 14.4K+ Views" },
+      { "k": "suu_pokedex", "label": "3D Pokédex Outro · PokeSuutamie" }
     ],
-    "reel_cuts": [
-      "p_trailer",
-      "g_glossa",
-      "t_yig",
-      "c_pull"
-    ]
+    "reel_cuts": ["suu_missingno", "x_gumball", "suu_3d_map", "yt_darksouls"]
   },
   "stats": [
-    {
-      "to": 1.8,
-      "dec": 1,
-      "suf": "M+",
-      "label": "Views on videos I edited"
-    },
-    {
-      "to": 69.9,
-      "dec": 1,
-      "suf": "%",
-      "label": "Stayed to watch, best AI Short"
-    },
-    {
-      "to": 12,
-      "dec": 0,
-      "suf": "+",
-      "label": "Countries I've worked for"
-    },
-    {
-      "to": 9,
-      "dec": 0,
-      "suf": " yrs",
-      "label": "Editing and motion"
-    },
-    {
-      "to": 3,
-      "dec": 0,
-      "suf": " yrs",
-      "label": "Building software"
-    }
+    { "to": 1.8, "dec": 1, "suf": "M+", "label": "Views on videos I edited" },
+    { "to": 12, "dec": 0, "suf": "+", "label": "Countries I've worked for" },
+    { "to": 9, "dec": 0, "suf": " yrs", "label": "Editing and motion" },
+    { "to": 3, "dec": 0, "suf": " yrs", "label": "Building software" }
   ],
   "formats": [
-    "AI UGC",
-    "AI voice ads",
-    "AI clip ads",
-    "Faceless story ads",
-    "iMessage ads",
-    "Reddit-post ads",
-    "Static ads",
-    "App demo cuts",
-    "Pack-pull reactions",
-    "Toon Shorts",
-    "POV Shorts",
-    "Mythology explainers",
-    "Music videos",
-    "YouTube edits",
-    "Thumbnails"
+    "YouTube Long-Form",
+    "Documentaries",
+    "Gaming & Lore Essays",
+    "Motion Graphics",
+    "3D & Blender",
+    "Sound Design",
+    "Color & Pacing",
+    "Thumbnails",
+    "Showreels"
   ],
   "work": [
     {
-      "k": "p_trailer",
-      "title": "Zypiz · Still Doubting Me?",
-      "tag": "AI Animation",
+      "k": "suu_missingno",
+      "title": "MissingNo. Documentary (Opening)",
+      "tag": "PokeSuutamie · 16:9 YouTube",
+      "pill": "Long-Form",
       "filter": "anim",
-      "pill": "6 styles · one take",
-      "duration": 47
+      "duration": 90,
+      "note": "Opening 90s cut from The WILD Japanese Theories Behind MissingNo. (Ketsuban) — custom 3D, CRT compositing, and sound design."
     },
     {
-      "k": "g_glossa",
-      "title": "Glossa · Cloud Balm",
-      "tag": "AI Song Ad",
-      "filter": "anim",
-      "pill": "Pixar-style 3D",
-      "duration": 29
-    },
-    {
-      "k": "z_vampire",
-      "title": "Mercy Brown · Real Vampire",
-      "tag": "AI Animation",
-      "filter": "anim",
-      "pill": "▶ 3.9K views",
-      "duration": 48
-    },
-    {
-      "k": "t_yig",
-      "title": "TEORIZA · The Curse of Yig",
-      "tag": "Analog Horror",
-      "filter": "anim",
-      "pill": "Episode intro",
-      "duration": 20
-    },
-    {
-      "k": "z_medusa",
-      "title": "Medusa · The Gorgon",
-      "tag": "AI Animation",
-      "filter": "anim",
-      "pill": "▶ 2.3K views",
-      "duration": 36
-    },
-    {
-      "k": "d_snooze",
-      "title": "Snoozebrick · Cloud Pillow",
-      "tag": "Brick Toy",
-      "filter": "anim",
-      "pill": "Toy stop-motion",
-      "duration": 23
-    },
-    {
-      "k": "z_dracula",
-      "title": "Dracula · Real Blood?",
-      "tag": "AI Animation",
-      "filter": "anim",
-      "pill": "▶ 1.2K · day 1",
-      "duration": 28
-    },
-    {
-      "k": "z_poseidon",
-      "title": "Poseidon · God of the Sea",
-      "tag": "AI Animation",
-      "filter": "anim",
-      "pill": "3D Short",
-      "duration": 46
-    },
-    {
-      "k": "z_wendigo",
-      "title": "Wendigo · Swift Runner",
-      "tag": "AI Animation",
-      "filter": "anim",
-      "pill": "▶ 1.2K · day 1",
-      "duration": 29
-    },
-    {
-      "k": "z_godzilla",
-      "title": "Godzilla · Lucky Dragon",
-      "tag": "AI Animation",
-      "filter": "anim",
-      "pill": "Short",
-      "duration": 41
-    },
-    {
-      "k": "z_talos",
-      "title": "Talos · Bronze Robot",
-      "tag": "AI Animation",
-      "filter": "anim",
-      "pill": "Short",
-      "duration": 34
-    },
-    {
-      "k": "z_kuchisake",
-      "title": "Kuchisake-onna",
-      "tag": "AI Animation",
-      "filter": "anim",
-      "pill": "Japanese legend",
-      "duration": 38
-    },
-    {
-      "k": "z_whales",
-      "title": "Whales in the Desert",
-      "tag": "AI Animation",
-      "filter": "anim",
-      "pill": "Short",
-      "duration": 36
-    },
-    {
-      "k": "z_mapinguari",
-      "title": "Mapinguari · Ground Sloth",
-      "tag": "AI Animation",
-      "filter": "anim",
-      "pill": "Amazon legend",
-      "duration": 37
-    },
-    {
-      "k": "z_cyclops",
-      "title": "Cyclops · Elephant Skulls",
-      "tag": "AI Animation",
-      "filter": "anim",
-      "pill": "Short",
-      "duration": 33
-    },
-    {
-      "k": "a_knight",
-      "title": "Fallen Knight · Butterfly",
-      "tag": "AI Animation",
-      "filter": "anim",
-      "pill": "Dark fantasy",
-      "duration": 10
-    },
-    {
-      "k": "a_ruins",
-      "title": "Overgrown Ruins · FPV Run",
-      "tag": "AI Animation",
-      "filter": "anim",
-      "pill": "Dark fantasy",
-      "duration": 5
-    },
-    {
-      "k": "c_pull",
-      "title": "Crown Cards · Pack Pull",
-      "tag": "AI UGC",
+      "k": "x_gumball",
+      "title": "Gumball & Darwin Motion Edit",
+      "tag": "@zyp1z · X Showcase",
+      "pill": "Motion",
       "filter": "ugc",
-      "pill": "Ad",
-      "duration": 23
+      "duration": 31,
+      "note": "High-energy 3D polaroid, flashlight compositing, and beat-synced motion edit posted on X."
     },
     {
-      "k": "c_packs",
-      "title": "Crown Cards · Sealed Packs",
-      "tag": "AI UGC",
-      "filter": "ugc",
-      "pill": "Ad",
-      "duration": 10
+      "k": "suu_3d_map",
+      "title": "Japan 3D Map & Glitch Sequence",
+      "tag": "PokeSuutamie · 3D & Compositing",
+      "pill": "3D Motion",
+      "filter": "anim",
+      "duration": 45,
+      "note": "Custom 3D terrain camera flythrough, archival glitch transitions, and narrative pacing."
     },
     {
-      "k": "c_katana",
-      "title": "Katana Unboxing · Hook",
-      "tag": "AI UGC",
-      "filter": "ugc",
-      "pill": "Ad hook",
-      "duration": 6
+      "k": "yt_darksouls",
+      "title": "Gaming Channel Retention Cut",
+      "tag": "YouTube · 14.4K+ Views",
+      "pill": "Retention",
+      "filter": "anim",
+      "duration": 75,
+      "note": "Tightened hook, visual metaphors, and audio-driven pacing that lifted the channel from ~400 to 14.4K+ views."
     },
     {
-      "k": "s_sneaker",
-      "title": "Sneaker · Product Spot",
-      "tag": "AI Product Ad",
-      "filter": "ugc",
-      "pill": "Spec ad",
-      "duration": 4
+      "k": "suu_pokedex",
+      "title": "Type: Null & 3D Pokédex Outro",
+      "tag": "PokeSuutamie · After Effects + 3D",
+      "pill": "3D Motion",
+      "filter": "anim",
+      "duration": 87,
+      "note": "Custom 3D Pokédex rig, UI overlays, and cohesive documentary outro."
     }
   ],
-  "cases_intro": "Real numbers from YouTube Studio, each one labelled with what it measures. Read on 26 Oct 2026, last 28 days.",
+  "cases_intro": "Two real 16:9 breakdowns — from documentary world-building to YouTube retention turnarounds.",
   "cases": [
     {
       "publish": true,
-      "k": "z_vampire",
-      "title": "Mercy Brown, the real vampire panic",
-      "client": "Zypiz channel · YouTube Shorts",
-      "problem": "Turn an 1892 New England news story into a 49-second Short that people finish.",
-      "did": "Hook written as a question the first frame answers, character scenes, voice and a sound bed mixed under the narration.",
+      "k": "suu_missingno",
+      "title": "The WILD Japanese Theories Behind MissingNo. (Ketsuban)",
+      "client": "PokeSuutamie · YouTube Documentary",
+      "problem": "Turn dense Japanese archival magazine research and glitch lore into an 11-minute 16:9 documentary that keeps viewers locked in.",
+      "did": "Built custom Blender 3D scenes, CRT compositing, kinetic Japanese/English typography, and a -14 LUFS sound mix.",
       "results": [
-        {
-          "value": "3.9K",
-          "label": "views",
-          "measures": "YouTube views"
-        },
-        {
-          "value": "60.2%",
-          "label": "stayed to watch",
-          "measures": "YouTube Shorts retention"
-        },
-        {
-          "value": "33 s",
-          "label": "average view, 49 s Short",
-          "measures": "Average view duration"
-        }
-      ],
-      "proof": null,
-      "todo": "proof: YouTube Studio screenshot (assets/proof-vampire.webp)"
+        { "value": "11:27", "label": "full documentary cut", "measures": "1080p30 master with -14 LUFS broadcast mix" },
+        { "value": "3D + 2D", "label": "custom Blender & AE", "measures": "3D Japan map, Pokédex rig, and bespoke typography" },
+        { "value": "90s", "label": "hook & setup sequence", "measures": "Zero dead air from frame one" }
+      ]
     },
     {
       "publish": true,
-      "k": "z_medusa",
-      "title": "Medusa, told in 36 seconds",
-      "client": "Zypiz channel · YouTube Shorts",
-      "problem": "Retell a myth everyone thinks they know without losing the viewer in the first seconds.",
-      "did": "Script, voice, 3D scenes and captions placed so the face of the story is always centred on a phone.",
+      "k": "yt_darksouls",
+      "title": "YouTube Gaming Channel Retention Overhaul",
+      "client": "Gaming Creator · YouTube",
+      "problem": "Early channel uploads stalled around ~400 views with flat pacing and weak opening retention.",
+      "did": "Rebuilt the opening 30-second hook, added custom motion metaphors, tightened audio pacing, and paired it with a high-contrast thumbnail.",
       "results": [
-        {
-          "value": "2.3K",
-          "label": "views",
-          "measures": "YouTube views"
-        },
-        {
-          "value": "59.0%",
-          "label": "stayed to watch",
-          "measures": "YouTube Shorts retention"
-        },
-        {
-          "value": "26 s",
-          "label": "average view, 36 s Short",
-          "measures": "Average view duration"
-        }
-      ],
-      "proof": null,
-      "todo": "proof: YouTube Studio screenshot (assets/proof-medusa.webp)"
-    },
-    {
-      "publish": false,
-      "k": "c_pull",
-      "title": "Crown Cards paid ads",
-      "client": "Crown Cards · Meta ads",
-      "problem": "TODO: the brief in one line",
-      "did": "TODO: what I cut and changed",
-      "results": [],
-      "proof": null,
-      "todo": "Needs real Ads Manager numbers (CTR, hook rate, CPA or ROAS, saying which) + permission from Crown Cards + a screenshot. Stays hidden until publish=true."
+        { "value": "14.4K+", "label": "views on breakout upload", "measures": "Up from ~400 average views per video" },
+        { "value": "36x", "label": "reach lift", "measures": "Driven by tighter 30s hook and packaging" },
+        { "value": "16:9", "label": "full YouTube delivery", "measures": "Pacing, SFX, and custom thumbnail" }
+      ]
     }
   ],
   "testimonials": [],
-  "testimonials_todo": "Add {\"quote\", \"name\", \"role\", \"company\"} items with written permission (Crown Cards: Samuel?). The section only renders when this list is not empty.",
   "statics": {
-    "kicker": "Statics and thumbnails",
-    "title": "Stills that stop the scroll",
-    "note": "Crown Cards ads · YouTube thumbnails",
-    "ads": [
-      {
-        "src": "assets/ad-imessage.webp",
-        "label": "iMessage ad",
-        "alt": "iMessage-style static ad for Crown Cards"
-      },
-      {
-        "src": "assets/ad-reddit.webp",
-        "label": "Reddit post ad",
-        "alt": "Reddit post-style static ad for Crown Cards"
-      },
-      {
-        "src": "assets/ad-keep-or-sell.webp",
-        "label": "Keep or sell",
-        "alt": "Keep or sell static ad"
-      },
-      {
-        "src": "assets/ad-notes.webp",
-        "label": "Notes app ad",
-        "alt": "Notes app-style static ad"
-      },
-      {
-        "src": "assets/ad-meme.webp",
-        "label": "Meme ad",
-        "alt": "Meme-style static ad"
-      },
-      {
-        "src": "assets/ad-pikachu.webp",
-        "label": "Pikachu meme",
-        "alt": "Pikachu meme static ad"
-      },
-      {
-        "src": "assets/ad-real-money.webp",
-        "label": "Real money",
-        "alt": "Turn packs into real money static ad"
-      },
-      {
-        "src": "assets/ad-wait-online.webp",
-        "label": "Wait... online?",
-        "alt": "Wait, you can open packs online static ad"
-      }
-    ],
+    "kicker": "Thumbnails",
+    "title": "Thumbnails that earn the click",
+    "note": "YouTube thumbnails",
+    "ads": [],
     "thumbs": [
-      {
-        "src": "assets/thumb-dark-souls.webp",
-        "label": "Dark Souls",
-        "alt": "Dark Souls YouTube thumbnail"
-      },
-      {
-        "src": "assets/thumb-cuphead.webp",
-        "label": "Cuphead",
-        "alt": "Cuphead YouTube thumbnail"
-      },
-      {
-        "src": "assets/thumb-novo-jogo.webp",
-        "label": "Novo Jogo",
-        "alt": "New game YouTube thumbnail"
-      },
-      {
-        "src": "assets/thumb-bendy.webp",
-        "label": "Bendy",
-        "alt": "Bendy YouTube thumbnail"
-      },
-      {
-        "src": "assets/thumb-lethal-company.webp",
-        "label": "Lethal Company",
-        "alt": "Lethal Company YouTube thumbnail"
-      },
-      {
-        "src": "assets/thumb-minecraft.webp",
-        "label": "Minecraft",
-        "alt": "Minecraft YouTube thumbnail"
-      }
+      { "src": "assets/thumb-dark-souls.webp", "label": "Dark Souls", "alt": "Dark Souls YouTube thumbnail" },
+      { "src": "assets/thumb-cuphead.webp", "label": "Cuphead", "alt": "Cuphead YouTube thumbnail" },
+      { "src": "assets/thumb-novo-jogo.webp", "label": "Indie Showcase", "alt": "Indie game showcase YouTube thumbnail" },
+      { "src": "assets/thumb-bendy.webp", "label": "Bendy", "alt": "Bendy horror YouTube thumbnail" },
+      { "src": "assets/thumb-lethal-company.webp", "label": "Lethal Company", "alt": "Lethal Company YouTube thumbnail" },
+      { "src": "assets/thumb-minecraft.webp", "label": "Minecraft", "alt": "Minecraft YouTube thumbnail" }
     ]
   },
   "systems": {
     "featured": {
-      "role": "AI engineer + developer · 2025",
+      "role": "Post-production + tooling · 2025",
       "title": "BeeCatalog",
-      "tagline": "Amazon listings from a product photo. Then from the invoice alone.",
+      "tagline": "Automating repetitive catalog work so creative time goes to the timeline.",
       "paras": [
-        "I started as a catalog specialist on Amazon listings, entering every product by hand. A batch took about 15 days. In early 2025 I studied AI and built a prototype: upload the image, title and code, and the listing is ready.",
-        "V2, which I was building when I left, reads the invoice (NF-e), generates the product images with AI and fills Amazon's own bulk spreadsheet in batches, so it needs no Amazon API."
+        "I started as a catalog specialist entering every product by hand — a batch took about 15 days. I built a custom tool that reads the invoice (NF-e), prepares the product assets, and fills the bulk spreadsheet automatically.",
+        "The same engineering mindset powers my editing pipeline: automated silence detection, frame-accurate QC contact sheets, and clean -14 LUFS loudness normalization."
       ],
       "badges": [
-        {
-          "text": "99.998% less time · 64,800× faster",
-          "hi": true
-        },
-        {
-          "text": "Got me promoted",
-          "hi": true
-        },
-        {
-          "text": "Prototype sold to another company",
-          "hi": false
-        },
-        {
-          "text": "V2 in progress when I left",
-          "hi": false
-        }
+        { "text": "15 days → 20 seconds", "hi": true },
+        { "text": "Got me promoted", "hi": true },
+        { "text": "Prototype sold to another company", "hi": false }
       ],
       "flow": [
         "Invoice (NF-e) in",
-        "AI reads every item, stock and price",
-        "AI generates the product images",
-        "Fills Amazon's bulk spreadsheet",
+        "Reads every item, stock and price",
+        "Prepares product assets",
+        "Fills bulk spreadsheet",
         "Whole batch listed"
       ],
       "before": "15 days",
@@ -499,18 +179,12 @@
     "cards": [
       {
         "viz": "chain",
-        "role": "My own product · 2026",
-        "title": "Claude → 3D animation",
-        "text": "A workflow that turns a script into an animated 3D Short through Claude: voice, scenes, sound design and a QA pass on every frame. My Zypiz channel runs on it, with scenes rendered in Creatorize's 3D engine.",
+        "role": "Post-Production Pipeline · 2026",
+        "title": "Zypiz Edit & QC Suite",
+        "text": "Custom Python + FFmpeg tools for Premiere Pro and After Effects: automated silence pre-cuts, speech-to-visual sync checks, and -14 LUFS broadcast loudness verification.",
         "badges": [
-          {
-            "text": "69.9% stayed to watch",
-            "hi": true
-          },
-          {
-            "text": "In progress",
-            "hi": false
-          }
+          { "text": "-14 LUFS broadcast mix", "hi": true },
+          { "text": "Frame-accurate QC", "hi": false }
         ]
       },
       {
@@ -519,14 +193,8 @@
         "title": "Nowey",
         "text": "Automotive management. Take a photo of the license plate and the car is registered, catalogued and managed from there. I designed the architecture, then left the team.",
         "badges": [
-          {
-            "text": "System architecture",
-            "hi": false
-          },
-          {
-            "text": "Plate recognition",
-            "hi": false
-          }
+          { "text": "System architecture", "hi": false },
+          { "text": "Plate recognition", "hi": false }
         ]
       },
       {
@@ -535,203 +203,66 @@
         "title": "Mironga",
         "text": "A religious goods brand built from zero: a monthly subscription box delivered at home. I made the brand and the product, and worked out how it could stand apart from other brands.",
         "badges": [
-          {
-            "text": "Brand from zero",
-            "hi": false
-          },
-          {
-            "text": "Subscription box",
-            "hi": false
-          }
+          { "text": "Brand from zero", "hi": false },
+          { "text": "Subscription box", "hi": false }
         ]
       }
     ]
   },
   "process": [
     {
-      "title": "Brief and references",
-      "text": "Top ads in the account, the hook, and what has to stay real: the app, the pack, the price.",
+      "title": "Raw footage & brief",
+      "text": "Ingest A-roll, scripts, and references. Map the core story arc and target audience before touching a single effect.",
       "who": "me",
-      "who_label": "I decide"
+      "who_label": "Editor"
     },
     {
-      "title": "Script and hooks",
-      "text": "Several hooks per concept. One picture per line, first second built as the thumbnail.",
-      "who": "ai",
-      "who_label": "AI drafts · I pick"
-    },
-    {
-      "title": "Generate",
-      "text": "Scenes, voices, characters and layered CTA art, generated as parts I can animate.",
-      "who": "ai",
-      "who_label": "AI generates"
-    },
-    {
-      "title": "Cut, motion, sound",
-      "text": "After Effects and Premiere. Levels checked against the voice, every frame watched before delivery.",
+      "title": "Story hunt & pacing",
+      "text": "Build the dry assembly first: tighten silences, lock speech-to-visual sync, and craft a hook that earns the first 30 seconds.",
       "who": "me",
-      "who_label": "I finish"
+      "who_label": "Editor"
+    },
+    {
+      "title": "Motion, 3D & graphics",
+      "text": "Layer custom After Effects typography, Blender 3D scenes, and purposeful visual metaphors that clarify the narrative.",
+      "who": "me",
+      "who_label": "Motion"
+    },
+    {
+      "title": "Sound design & delivery",
+      "text": "Mix dialogue, risers, foley, and music to -14 LUFS, then export clean 16:9 masters ready for YouTube or X.",
+      "who": "me",
+      "who_label": "Mix"
     }
   ],
   "tools": [
     {
-      "group": "// ai-and-agents",
+      "group": "// edit-and-color",
       "items": [
-        [
-          "Claude Code",
-          "claude"
-        ],
-        [
-          "Codex",
-          "openai"
-        ],
-        [
-          "ChatGPT · GPT Image",
-          "chatgpt"
-        ],
-        [
-          "Cursor",
-          "cursor"
-        ],
-        [
-          "Trae",
-          "trae"
-        ],
-        [
-          "Antigravity",
-          "antigravity"
-        ],
-        [
-          "Gemini · Nano Banana",
-          "gemini"
-        ],
-        [
-          "DeepSeek",
-          "deepseek"
-        ],
-        [
-          "Kimi",
-          "kimi"
-        ],
-        [
-          "Hermes",
-          "hermes"
-        ]
+        ["Premiere Pro", "pr"],
+        ["DaVinci Resolve", "davinci2"],
+        ["VEGAS Pro", "vegas2"]
       ]
     },
     {
-      "group": "// generate-and-voice",
+      "group": "// motion-and-3d",
       "items": [
-        [
-          "Higgsfield",
-          "higgsfield"
-        ],
-        [
-          "Google Flow",
-          "flow"
-        ],
-        [
-          "Kie.ai",
-          "kie"
-        ],
-        [
-          "Creatorize",
-          "creatorize"
-        ],
-        [
-          "ElevenLabs",
-          "elevenlabs"
-        ],
-        [
-          "VoiceStudio",
-          "voicestudio"
-        ],
-        [
-          "Kokoro TTS",
-          "kokoro"
-        ],
-        [
-          "Chatterbox",
-          "chatterbox"
-        ]
+        ["After Effects", "ae"],
+        ["Blender", "blender"],
+        ["Photoshop", "ps"]
       ]
     },
     {
-      "group": "// build",
+      "group": "// design-and-build",
       "items": [
-        [
-          "Java",
-          "java"
-        ],
-        [
-          "Python",
-          "python"
-        ],
-        [
-          "JavaScript",
-          "js"
-        ],
-        [
-          "React",
-          "react"
-        ],
-        [
-          "Next.js",
-          "nextjs"
-        ],
-        [
-          "VS Code",
-          "vscode"
-        ],
-        [
-          "Git · GitHub",
-          "github"
-        ],
-        [
-          "Figma",
-          "figma"
-        ],
-        [
-          "Notion",
-          "notion"
-        ],
-        [
-          "Obsidian",
-          "obsidian"
-        ]
-      ]
-    },
-    {
-      "group": "// edit-and-motion",
-      "items": [
-        [
-          "After Effects",
-          "ae"
-        ],
-        [
-          "Premiere Pro",
-          "pr"
-        ],
-        [
-          "Photoshop",
-          "ps"
-        ],
-        [
-          "DaVinci Resolve",
-          "davinci2"
-        ],
-        [
-          "Vegas Pro",
-          "vegas2"
-        ],
-        [
-          "Blender",
-          "blender"
-        ],
-        [
-          "FFmpeg",
-          "ffmpeg"
-        ]
+        ["Figma", "figma"],
+        ["FFmpeg", "ffmpeg"],
+        ["Python", "python"],
+        ["JavaScript", "js"],
+        ["React", "react"],
+        ["VS Code", "vscode"],
+        ["GitHub", "github"],
+        ["Notion", "notion"]
       ]
     }
   ],
@@ -739,97 +270,48 @@
     "photo": "assets/photo-marcelo.webp",
     "photo_alt": "Marcelo, the human behind Zypiz, wearing glasses",
     "title": "The human behind the goblin",
-    "bio": "I'm Marcelo, online <em>Zypiz</em>. I've edited for <em>9 years</em>: musicians and YouTubers in Brazil, now clients in <em>12+ countries</em>. I'm on Crown Cards today, cutting their ads and improving the system behind them. I also make static ads and thumbnails, and I've been building software for <em>3 years</em>.",
+    "bio": "I'm Marcelo, online <em>Zypiz</em>. I've edited for <em>9 years</em>: musicians, documentaries, and YouTubers in Brazil and across <em>12+ countries</em>. I pair Premiere Pro, After Effects, and Blender with custom thumbnails and <em>3 years</em> of software engineering.",
     "roles": [
-      {
-        "y": "9 yrs",
-        "label": "Video editor",
-        "na": false
-      },
-      {
-        "y": "3 yrs",
-        "label": "Developer",
-        "na": false
-      },
-      {
-        "y": "since 2025",
-        "label": "AI engineer",
-        "na": true
-      },
-      {
-        "y": "brand + UX",
-        "label": "Product design",
-        "na": true
-      }
+      { "y": "9 yrs", "label": "Video editor", "na": false },
+      { "y": "9 yrs", "label": "Motion designer", "na": false },
+      { "y": "3 yrs", "label": "Developer", "na": true },
+      { "y": "brand + UX", "label": "Thumbnails & design", "na": true }
     ],
     "edu": [
-      {
-        "name": "Systems Analysis and Development",
-        "where": "Cruzeiro do Sul Virtual · degree",
-        "status": "In progress",
-        "done": false
-      },
-      {
-        "name": "Java Full Stack Developer",
-        "where": "EBAC · technical course, 2023 to 2025",
-        "status": "Completed",
-        "done": true
-      },
-      {
-        "name": "Development courses",
-        "where": "Alura",
-        "status": "Ongoing",
-        "done": false
-      }
+      { "name": "Systems Analysis and Development", "where": "Cruzeiro do Sul Virtual · degree", "status": "In progress", "done": false },
+      { "name": "Java Full Stack Developer", "where": "EBAC · technical course, 2023 to 2025", "status": "Completed", "done": true },
+      { "name": "Development courses", "where": "Alura", "status": "Ongoing", "done": false }
     ]
   },
   "cta": {
-    "title": "Got an ad that needs to <em>bite?</em>",
-    "text": "Send the brief, the footage or just the product page. I send back a first cut you can run."
+    "title": "Got a video that needs to <em>bite?</em>",
+    "text": "Send the footage, the script or your channel link. I send back a cut people actually finish."
   },
   "faq": [
     {
       "publish": true,
-      "q": "What is AI and what stays real in your ads?",
-      "a": "The product stays real: app screens, packs, cards and prices come from real footage. AI makes what you can't shoot, like scenes, voices and characters. Anything a viewer can check on screen matches the footage."
+      "q": "What types of videos do you edit?",
+      "a": "Primarily 16:9 YouTube long-form videos, documentaries, gaming/lore essays, and custom motion-graphics edits. Every cut is built around narrative pacing and retention."
     },
     {
       "publish": true,
-      "q": "Which platforms do you cut for?",
-      "a": "Meta (Facebook and Instagram), TikTok and YouTube Shorts, all in vertical 9:16. Each hook is cut as its own variation so you can test them against each other."
+      "q": "How do you handle pacing and retention?",
+      "a": "Every project starts with a dry story assembly — cutting dead air, locking speech-to-visual sync, and designing a strong 30-second hook before adding 2D/3D motion."
     },
     {
       "publish": true,
-      "q": "What do you need from me?",
-      "a": "The offer, any raw footage or screen recordings, and the ads that already work for you. A product page is enough to start."
-    },
-    {
-      "publish": false,
-      "q": "How fast do you deliver?",
-      "a": "TODO: first cut in X days, revisions in Y.",
-      "todo": "real turnaround"
-    },
-    {
-      "publish": false,
-      "q": "How many videos can you make per week?",
-      "a": "TODO: N finished ads per week.",
-      "todo": "real weekly capacity"
-    },
-    {
-      "publish": false,
-      "q": "Do you do a test ad?",
-      "a": "TODO: free or paid, and what the test includes.",
-      "todo": "free or paid test"
+      "q": "Do you do 3D and custom motion graphics?",
+      "a": "Yes. I build custom After Effects rigs, UI overlays, camera flythroughs, and Blender 3D sequences rather than relying on generic template packs."
     },
     {
       "publish": true,
-      "q": "Can you build the system, not just the video?",
-      "a": "Yes. I'm a developer and AI engineer as well as an editor. BeeCatalog and my Claude animation workflow are both systems I designed and built."
+      "q": "What is your typical turnaround?",
+      "a": "Short motion edits take 2–4 days; full 10–15 minute YouTube documentaries typically take 5–10 days depending on 3D and archival research scope."
     },
     {
       "publish": true,
-      "q": "How do I send a brief?",
-      "a": "Email ozyph1z@gmail.com, WhatsApp +55 38 99936-7803, message zypizediting on Discord or DM @zyp1z on X. Whichever you use, I answer there."
+      "q": "How do we send footage and review cuts?",
+      "a": "Google Drive or Frame.io for raw footage and timestamped revision rounds, with final masters delivered in 1080p/4K MP4 at -14 LUFS."
     }
   ],
   "footer": {
